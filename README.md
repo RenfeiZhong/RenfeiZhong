@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="hi, i'm renfei. i build agents and sites." width="100%" />
+  <img src="assets/banner.svg" alt="hi, i'm renfei. i build agents and sites." width="100%" />
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.jpg" alt="61.5 billion tokens with claude code, 209 million written by claude, 132 active days since june 2026" width="100%" />
+  <img src="assets/stats.svg" alt="1,229 contributions, 748 commits, 33 repos on github" width="100%" />
 </p>
 
 <p align="center">
