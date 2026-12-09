@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=Hi%20There!&fontSize=70&fontAlignY=35&desc=钟任飞%20|%20Centaur%20AI&descAlignY=60&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=Hi%20There!&fontSize=70&fontAlignY=35&desc=钟任飞&descAlignY=60&animation=twinkling" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=AI+Developer;Centaur+AI+Founder;Building+Agents+%26+Sites" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=AI+Developer;Building+Agents+%26+Sites" />
 </p>
 
 <p align="center">
