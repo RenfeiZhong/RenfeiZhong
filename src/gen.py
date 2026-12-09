@@ -1,4 +1,5 @@
-import base64,random
+import base64,os,random
+os.chdir(os.path.dirname(os.path.abspath(__file__)))  # run from anywhere
 random.seed(7)
 FONT="font-family:Times,'Times New Roman',serif;fill:#f6efe1;stroke:#f6efe1;stroke-linejoin:round"
 def stars(n,w,ymax):
