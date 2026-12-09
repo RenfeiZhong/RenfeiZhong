@@ -1,16 +1,12 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=Hi%20There!&fontSize=70&fontAlignY=35&desc=钟任飞&descAlignY=60&animation=twinkling" />
+  <img src="assets/banner.jpg" alt="hi, i'm renfei. i build agents and sites." width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=AI+Developer;Building+Agents+%26+Sites" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-1f2c47?style=flat-square&logo=python&logoColor=f6efe1" />
+  <img src="https://img.shields.io/badge/TypeScript-1f2c47?style=flat-square&logo=typescript&logoColor=f6efe1" />
+  <img src="https://img.shields.io/badge/Next.js-1f2c47?style=flat-square&logo=nextdotjs&logoColor=f6efe1" />
+  <img src="https://img.shields.io/badge/Claude-1f2c47?style=flat-square&logo=claude&logoColor=f6efe1" />
 </p>
 
 <p align="center">
@@ -19,9 +15,9 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=RenfeiZhong&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=RenfeiZhong&hide_border=true&background=1a1b27&ring=f6efe1&fire=c98a4b&currStreakNum=f6efe1&sideNums=f6efe1&currStreakLabel=f6efe1&sideLabels=9fb0cc&dates=7f8fa9&stroke=2a3a5c" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RenfeiZhong&color=blueviolet&style=for-the-badge&label=Profile+views" />
+  <img src="https://komarev.com/ghpvc/?username=RenfeiZhong&color=1f2c47&style=flat-square&label=profile+views" />
 </p>
