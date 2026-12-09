@@ -10,12 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RenfeiZhong&theme=tokyonight" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RenfeiZhong&theme=tokyonight" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=RenfeiZhong&hide_border=true&background=1a1b27&ring=f6efe1&fire=c98a4b&currStreakNum=f6efe1&sideNums=f6efe1&currStreakLabel=f6efe1&sideLabels=9fb0cc&dates=7f8fa9&stroke=2a3a5c" />
+  <img src="assets/stats.jpg" alt="61.5 billion tokens with claude code, 209 million written by claude, 132 active days since june 2026" width="100%" />
 </p>
 
 <p align="center">
